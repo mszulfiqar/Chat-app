@@ -1,7 +1,7 @@
 {
-  "name": "chatbackend",
+  "name": "chatapp",
   "version": "1.0.0",
-  "description": "",
+  "description": "chatapp with AI integration",
   "license": "ISC",
   "author": "",
   "type": "module",
@@ -10,8 +10,14 @@
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "dependencies": {
+    "@prisma/client": "^6.15.0",
+    "bcrypt": "^6.0.0",
+    "cors": "^2.8.5",
     "dotenv": "^17.2.1",
     "express": "^5.1.0",
-    "prisma": "^6.14.0"
+    "jsonwebtoken": "^9.0.2",
+    "nodemailer": "^7.0.6",
+    "prisma": "^6.15.0",
+    "resend": "^6.1.0"
   }
 }
